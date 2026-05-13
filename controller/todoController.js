@@ -1,4 +1,4 @@
-const TodoModel = require("../model/todomodel.js");
+const TodoModel = require("../model/todoModel.js");
 
 //CRUD Operation
 const getAllTodos = async (req, res) => {
