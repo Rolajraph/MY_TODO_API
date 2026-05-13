@@ -6,7 +6,7 @@ const {
     createTodo,
     updateTodo,
     deleteTodo,
-} = require('../controller/todoController');
+} = require('../controller/todoController.js');
 
 //Define routes
 router.get("/get-todos", getAllTodos);
